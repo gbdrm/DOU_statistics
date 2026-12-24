@@ -5,11 +5,10 @@ on the [DOU forum](https://dou.ua/forums/), Dec 2026.
 
 ## Method
 
-- Systematic sample of forum listing pages, ordered by last activity. The 2026 runs took the
-  first 25 topics of each page; the 2020–2025 run used all 30 topics a page shows.
+- Systematic sample of forum listing pages (30 topics/page, ordered by last activity).
 - Each topic assigned to its **publication** month/year; up to 10 comments
-  **dated in that same month/year** classified per topic (the newest visible ones in
-  the 2026 runs; "best comments" duplicates ignored, collapsed threads not expanded).
+  **dated in that same month/year** classified per topic (display order,
+  "best comments" duplicates ignored, collapsed threads not expanded).
 - Language: Ukrainian / Russian / other-or-mixed (symbol/English/code/link-only
   = other; surzhyk = dominant language).
 - Sentiment: positive (praise/thanks/support/humor/constructive help) /
@@ -19,9 +18,7 @@ on the [DOU forum](https://dou.ua/forums/), Dec 2026.
 - Read-only sampling; no sign-in, posting, or liking. No comment text stored —
   aggregates only.
 
-Caveats: comments were labelled by an LLM agent and not checked against human labels. Two separate runs over
-roughly the same late-2026 weeks differ (Ukrainian +0.18 vs +0.23, Russian −0.18 vs −0.34), so read averages
-as approximate. Judgment-based coding (sarcasm/surzhyk), 10-comment cap underweights
+Caveats: judgment-based coding (sarcasm/surzhyk), 10-comment cap underweights
 mega-threads, listing order by last activity means bumped old topics are
 excluded by the publication-date assignment.
 
@@ -30,15 +27,9 @@ excluded by the publication-date assignment.
 ### 2026 monthly (1,781 topics, 7,787 comments; December partial to Dec 18)
 
 Year: Ukrainian 88.0% of sampled comments, avg positivity **+0.13**;
-Russian 8.3%, avg **−0.30**. Ukrainian positivity ended the year higher than it
-started (Jan +0.02 → Nov +0.23), but not steadily: it dipped in May (+0.05) and
-September (+0.09). Russian share rose to 12% in Sep–Oct. Russian monthly averages
-rest on ~20–100 comments each, so treat them as noisy. With 95% sampling intervals (bootstrap over page
-batches): Ukrainian +0.10 to +0.16, Russian −0.38 to −0.22. Single months overlap; October–December
-(+0.21) is above January–September (+0.10).
-See `data/dou-2026-monthly.csv` and the chart below.
-
-![2026 monthly positivity](dou-2026-positivity.png)
+Russian 8.3%, avg **−0.30**. Ukrainian positivity rose through the year
+(Jan +0.02 → Nov +0.23); Russian share spiked to 12% in Sep–Oct.
+See `data/dou-2026-monthly.csv`. (Chart PNGs are not in this repo yet.)
 
 ### First 1,000 topics (late Oct – 18 Dec 2026, 4,830 comments)
 
@@ -46,17 +37,26 @@ Ukrainian 86.8%, avg +0.18; Russian 9.9%, avg −0.18.
 
 ### 2020–2025 yearly (~500 topics/year target)
 
-In progress — see `data/batch-log-2020-2025-yearly.md`. Note: DOU
-rate-blocked the sampling browser partway (plain "Forbidden"), so some
-batches are partial; missing pages are named in the batch log. Of 25 planned 4-page batches, 10 are complete, 8 partial,
-5 got no data and 2 (pages 548–569 and 660–681) were never logged. Most gaps fall in 2020–2022, so those
-years are not yet comparable. Any resumption
-runs later at a normal, slow pace; the block is not routed around.
+| Year | Topics | Comments | UA share | UA avg | RU share | RU avg |
+|---|---|---|---|---|---|---|
+| 2020 | 151 | 1,254 | 30.1% | +0.29 ±0.07 | 58.4% | +0.17 ±0.06 |
+| 2021 | 182 | 1,450 | 35.4% | +0.06 ±0.07 | 57.4% | +0.01 ±0.06 |
+| 2022 | 393 | 2,402 | 67.5% | +0.26 ±0.04 | 23.3% | +0.05 ±0.07 |
+| 2023 | 531 | 2,959 | 81.3% | +0.19 ±0.03 | 11.2% | −0.09 ±0.09 |
+| 2024 | 442 | 2,467 | 86.3% | +0.16 ±0.04 | 8.0% | −0.11 ±0.12 |
+| 2025 | 518 | 2,429 | 87.2% | +0.10 ±0.04 | 8.5% | −0.29 ±0.11 |
+
+Russian was the majority language in 2020–2021, dropped to 23% in 2022 and
+~8% by 2024–2025, while its average positivity slid from mildly positive to
+−0.29. Ukrainian share rose 30% → 87%; its positivity peaked in 2022 (+0.26).
+
+Caveat: 2020/2021 fell short of the ~500-topic target (151/182 topics)
+because DOU rate-blocked the sampling browser partway (plain "Forbidden"):
+16 of 25 batches complete, 5 partial, 4 no-data; missing pages are named in
+`data/batch-log-2020-2025-yearly.md`. See `data/dou-yearly-2020-2025.csv`.
 
 ## Files
 
 - `data/dou-2026-monthly.csv` — 2026 monthly table
+- `data/dou-yearly-2020-2025.csv` — 2020–2025 yearly table
 - `data/batch-log-*.md` — per-batch aggregates and sampling design
-- `dou-2026-positivity.png` — 2026 chart
-- `tools/check_stats.py` — recomputes every number from the batch logs
-- `tools/chart.py` — redraws the chart

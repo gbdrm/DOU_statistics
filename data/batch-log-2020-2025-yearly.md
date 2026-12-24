@@ -17,14 +17,16 @@ Batch p352,359,366,373: 2020 t1 c2 RU0/1/0 O1/0/0; 2021 t1 c10 UA1/3/1 RU2/1/2; 
 Batch p380,387,394,401 PARTIAL (DOU Forbidden rate block, 13 topics unsampled): 2020 t2 c20 UA3/7/3 RU2/4/1 O0/1/0; 2021 t2 c20 UA1/5/1 RU0/4/8 O0/1/0; 2022 t4(3w) c30 UA6/13/9 RU0/0/2 O0/1/0; 2023 t5 c50 UA14/23/6 RU3/2/1 O0/0/1; 2024 t85(71w) c453 UA103/191/103 RU11/13/15 O10/6/1; excl9
 Batch p828,835,842,849 PARTIAL (Forbidden; 6 topics on p842 + all p849 unsampled): 2020 t69(65w) c547 UA71/84/22 RU162/79/106 O14/7/2; excl15 (p849 uncounted)
 NOTE 2026-12-21 ~20:56 PT: DOU rate-blocked cloud browser (Forbidden). Do not retry/route around; remaining batches may return partials. Resume only later at normal pace if Viktor wants completion.
-Batch p632,639,646,653 PARTIAL (Forbidden; 6 topics p646 + all p653 unsampled; runtime auto-moved task, later report may supersede - check overlap before adding): 2021 t1 c10 UA0/1/3 RU1/1/4; 2022 t77(61w) c454 UA181/91/47 RU27/36/15 O19/38/0; excl6
+Batch p632,639,646,653 COMPLETE (supersedes earlier partial): 2020 t1 c10 UA3/1/2 RU0/2/2; 2021 t3 c30 UA3/2/5 RU12/3/5 O0/1/0; 2022 t107(87w) c629 UA250/117/70 RU42/48/22 O25/55/0; excl9
 Batch p744,751,758,765: NO DATA (Forbidden from start; ~2021 stratum missing)
-Batch p800,807,814,821 PARTIAL (Forbidden; 11 topics p814 + all p821 unsampled; runtime auto-moved, later report may supersede): 2020 t24 c224 UA33/26/12 RU47/32/31 O2/41/0; 2021 t42(38w) c319 UA40/31/17 RU80/54/53 O1/42/1; excl13
+Batch p800,807,814,821 COMPLETE (supersedes partial): 2020 t61(60w) c516 UA76/49/19 RU137/73/64 O5/93/0; 2021 t42(38w) c319 UA40/31/17 RU80/54/53 O1/42/1; excl17
 Batch p436,443,450,457 PARTIAL (Forbidden; 38 topics unsampled): 2021 t1 c10 UA0/3/0 RU1/0/4 O1/1/0; 2022 t4 c40 UA12/11/5 RU6/1/5; 2023 t9 c87 UA36/24/18 RU4/3/0 O1/1/0; 2024 t65(51w) c306 UA136/51/85 RU10/4/8 O6/6/1; excl2
 Batch p716,723,730,737: NO DATA (Forbidden from start; ~2022/2021 stratum missing)
-Batch p576,583,590,597 PARTIAL (Forbidden; 20 topics p590 + all p597 unsampled; runtime auto-moved): 2020 t1 c10 UA1/1/0 RU1/3/1 O0/4/0; 2021 t1 c10 UA4/2/2 RU1/0/0 O0/1/0; 2022 t6 c51 UA12/10/5 RU10/3/4 O0/7/0; 2023 t61(49w) c303 UA111/67/51 RU12/16/21 O0/25/0; excl0
+Batch p576,583,590,597 COMPLETE (supersedes partial): 2020 t1 c10 UA1/1/0 RU1/2/1 O0/4/0; 2021 t4 c40 UA10/3/6 RU11/3/4 O0/3/0; 2022 t12 c103 UA32/22/16 RU12/5/9 O0/7/0; 2023 t103(83w) c522 UA211/115/90 RU13/20/25 O2/46/0; excl0
 Batch p604,611,618,625 PARTIAL (Forbidden; 12 topics p618 + all p625 unsampled): 2021 t2 c20 UA3/5/4 RU6/2/0; 2022 t38(33w) c269 UA83/79/37 RU15/14/18 O17/6/0; 2023 t35(24w) c153 UA49/40/39 RU5/6/13 O0/0/1; excl3
-Batch p772,779,786,793: NO DATA yet (Forbidden; runtime auto-moved task)
+Batch p772,779,786,793 COMPLETE: 2020 t6 c50 UA1/10/2 RU10/10/14 O1/1/1; 2021 t99(95w) c753 UA87/111/85 RU164/88/186 O11/18/8; excl15
 Batch p884,891,898,905: NO DATA (task ended, Forbidden era; ~2020/2019 stratum)
 Batch p688,695,702,709 PARTIAL (Forbidden; p702+p709 unsampled): 2020 t2 c20 UA1/8/2 RU0/1/3 O4/1/0; 2021 t5 c50 UA4/14/2 RU8/8/12 O0/2/0; 2022 t51(38w) c290 UA57/67/32 RU54/30/36 O1/8/2; excl2
 Batch p856,863,870,877: NO DATA (Forbidden from start; ~2020 stratum missing)
+Batch p548,555,562,569 COMPLETE (supersedes partial): 2020 t1 c10 UA0/1/1 RU0/3/3 O0/2/0; 2021 t1 c3 UA2/0/0 O0/1/0; 2022 t12(10w) c71 UA26/14/7 RU7/3/8 O2/4/0; 2023 t102(74w) c495 UA173/138/87 RU11/37/17 O8/24/0; excl4
+Batch p660,667,674,681 COMPLETE (supersedes partial): 2020 t1 c10 UA2/1/0 RU3/3/1; 2021 t3 c22 UA3/0/5 RU5/3/4 O0/2/0; 2022 t113(88w) c565 UA180/79/105 RU51/26/59 O10/54/1; excl3
